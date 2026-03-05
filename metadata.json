@@ -1,0 +1,5 @@
+{
+  "name": "P-Flow",
+  "description": "A dynamic scheduling engine for irregular schedules, featuring start-point offset and automatic re-balancing.",
+  "requestFramePermissions": []
+}
